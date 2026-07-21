@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sprout and Grow</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://use.typekit.net/uzr8otm.css">
+</head>
+
+
+<body>
+    <header>
+        <!-- Header content goes here: logo, navigation bar -->
+         <nav class="navbar">
+        <img src="images/sprout-grow-horizontal-524-transparent.jpg" id="heading-logo" alt="sprout and grow logo">
+          <ul class="nav-links">
+               <li><a href="index.html">Home</a></li> 
+               <li><a href="about.html">About</a></li>
+               <li><a href="products.html" >Products</a></li>
+               <li class="dropdown">
+                <a href="events.html" class="dropbtn">Events &#x25BE;</a>
+                    <ul class="dropdown-menu">
+                    <li><a href="form.html">Register for Event</a></li></ul> 
+                </li>
+         </ul>
+        </nav>
+    </header>
+
+
+    <main>
+        <!-- About page content goes here: company history, mission, team info -->
+       <div class="background-register"><h4>Register for an Event</h4></div>
+<br>
+         <form 
+          id="questions" 
+          method="post" 
+          action=""
+          >
+      <label for="firstname"> First Name</label> 
+      <br>
+      <input 
+             type="text" 
+             name="firstname"
+             id="firstname"
+             >
+      <br>
+      <label for="lastname"> Last Name</label> 
+      <br>
+      <input 
+             type="text" 
+             name="lastname"
+             id="lastname"
+             >
+      <br>
+      <label for="email"> Email</label> 
+      <br>
+      <input 
+             type="email" 
+             name="email"
+             id="email"
+             >
+      <br>
+      <label for="phone"> Phone</label>
+      <br>
+      <input
+             type="tel"
+             name="phone"
+             id="phone"
+             >
+      <br>
+      <label for="text"> Please describe your gardening experience level.</label>  
+      <br>
+      <textarea id="textarea"
+                  name="textarea">
+                  </textarea>
+        <br>
+        <fieldset>
+        <legend> Which event(s) will you be attending?</legend>
+      <input
+             type="checkbox"
+             name="area"
+             value="community" id="community">
+      <label for="community"> Community Garden Volunteering </label>
+      <input
+             type="checkbox"
+             name="area"
+             value="Beekeeping" id="beekeeping">
+      <label for="beekeeping"> Beekeeping Basics </label>
+       <input
+             type="checkbox"
+             name="area"
+             value="junior" id="junior">
+      <label for="junior"> Junior Gardeners </label>
+      </fieldset>
+      <br>
+        <fieldset>
+        <legend> What is the best way to contact you?</legend>
+      <input
+             type="radio"
+             name="favcontact"
+             value="text" id="text">
+      <label for="text"> Text </label>
+      <input
+             type="radio"
+             name="favcontact"
+             value="call" id="call">
+      <label for="call"> Call </label>
+      <input
+             type="radio"
+             name="favcontact"
+             value="email" id="email">
+      <label for="email"> Email </label>
+      </fieldset>
+      <br>
+      <label for="eventtype"> How did you hear about us?</label>
+      <br>
+      <select
+              name="eventtype"
+              id="eventtype">
+      <option
+              value="personal">Personal Recommendation</option>
+        <option
+                value="social">Social Media</option>
+        <option
+                value="local">Local Advertisement</option>
+        <option
+                value="other">Other</option>  
+      </select>
+      <br>
+        <input
+             type="submit"
+             >
+</form>
+         <h3>We look forward to your visit!</h3>
+<br>
+<img src="images/sprout-grow-horizontal-524-transparent.png" id="form-page-logo" alt="sprout and grow logo">
+    </main>
+
+
+    <footer>
+        <!-- Footer content goes here: copyright info, social media links -->
+         <ul class="social-media-links">
+             <h3>Follow Us!</h3>
+         <li> <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+         <img src="images/instagram.svg" id="instagram-logo" alt="instagram logo">
+         </a></li>
+         <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+         <img src="images/facebook.svg" id="facebook-logo" alt="facebook logo">
+         </a></li>
+         <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">
+         <img src="images/tiktok.svg" id="tiktok-logo" alt="tiktok logo">
+         </a></li>
+         <li><a href="https://www.x.com/" target="_blank" rel="noopener noreferrer">
+         <img src="images/x.svg" id="x-logo" alt="x logo">
+         </a></li>
+         </ul>
+
+         <div>&copy; 2026 Sprout and Grow</div>
+    </footer>
+</body>
+</html>
